@@ -11,7 +11,7 @@ namespace JobFinderApp.Services
 {
     public class GeminiService
     {
-        private readonly string apiKey = "AIzaSyCoEX6qCIOPSHJiSWNHY-FBvUErvfA0QXM";
+        private readonly string apiKey = "#YourApiKey";
 
         public async Task<string> Generate(string prompt)
         {
